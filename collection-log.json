@@ -12366,5 +12366,33 @@
 			"The Fractured Archive"
 		],
 		"comp": null
+	},
+	"35027": {
+		"name": "Fremennik graceful ornament kit",
+		"tabs": [
+			"Prison of R\u00e6un"
+		],
+		"comp": null
+	},
+	"35029": {
+		"name": "Fremennik sail fabric",
+		"tabs": [
+			"Prison of R\u00e6un"
+		],
+		"comp": null
+	},
+	"35031": {
+		"name": "Ghostly sail fabric",
+		"tabs": [
+			"Sailing Miscellaneous"
+		],
+		"comp": null
+	},
+	"35033": {
+		"name": "Sunken treasure",
+		"tabs": [
+			"Prison of R\u00e6un"
+		],
+		"comp": null
 	}
 }

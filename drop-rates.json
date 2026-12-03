@@ -223,7 +223,8 @@
 		"Voidwaker hilt": 0.0010964912280702066
 	},
 	"Ascension rocks": {
-		"Rock golem": 1.4679976512055326e-05
+		"Ascension shards": 0.5,
+		"Rock golem": 1.5124016938927731e-05
 	},
 	"Ash pile": {
 		"Rock golem": 1.3493455673918575e-06
@@ -861,6 +862,9 @@
 	"Chest (Obor's lair)": {
 		"Giant key": 0.0625,
 		"Hill giant club": 0.008474576271186418
+	},
+	"Chest (Prison of R\u00e6un)": {
+		"Sunken treasure": 0.8
 	},
 	"Chest (The Fractured Archive)": {
 		"Archivist's folio (inert)": 0.06666666666666665,
